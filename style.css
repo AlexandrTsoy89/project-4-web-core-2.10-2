@@ -1,0 +1,197 @@
+@font-face {
+    font-family: 'TT Lakes Thin';
+    src: url('fonts/TTLakes-Thin.eot') format('embedded-opentype'),
+        url('fonts/TTLakes-Thin.woff') format('woff'),
+        url('fonts/TTLakes-Thin.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.service {
+    margin: auto;
+    overflow: auto;
+    font-family: 'TT Lakes Thin';
+}
+
+.service__menu {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 10px;
+    height: 88px;
+    border-bottom: 1px solid #d9fff5;
+
+
+}
+
+.service__icons1 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.service__icons2 {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.service__icon{
+    margin-left: 15px;
+
+}
+
+.service__line1 {
+    height: 32px;
+    border-right: 2px solid #eaeaea;
+    margin-top: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    display: none;
+
+}
+
+.service__line2 {
+    height: 32px;
+    border-right: 2px solid #eaeaea;
+    margin-top: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+
+.menu-service {
+    display: flex;
+    overflow: auto;
+    margin-left: 40px;
+       
+}
+
+.menu-service__element {
+    width: 246px;
+    height: 40px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+
+    
+}
+
+.service__icon--hidden {
+    display: none;
+}
+
+.main {
+    background-color: #F8F8F8;
+    color: #1b1c21;
+    padding: 15px;
+    
+}
+
+.main__title {
+    display: flex;
+}
+
+h1 {
+    border-left: 4px solid #41f6d7;
+    height: 40px;
+    padding-left: 20px;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.main__icons {
+    display: none;
+    
+
+}
+
+button {
+    background-color: #F8F8F8;
+    border: none;
+    font-size:18px;
+    color: #7e7382;
+    font-weight: 500;
+    padding: 4px;
+    
+}
+
+button:hover {
+    border: 2px solid #B8FFEC;
+    background-color: #fff;
+}
+
+li {
+    list-style-type: none;
+    
+}
+
+p {
+    margin: 5px;
+    color: black;
+    
+}
+
+
+.expand__link {
+  font-size: 16px;
+  line-height: 24px;
+  color: #1b1c21;
+  text-decoration: none;
+  font-weight: 600;
+  padding-left: 5px;
+}
+
+@media only screen and (min-width: 768px) {
+
+    .service__line1 {
+
+        display: flex;
+    }
+
+    .service__icon--hidden {
+    display: flex;
+    
+    }
+
+
+   .service__info {
+    display: flex;
+   }
+
+    .service__menu {
+    display: flex;
+    justify-content: space-between;
+   }
+   
+
+
+}
+
+@media only screen and (min-width: 1120px) {
+
+    .service__menu {
+    display: none;
+    
+   }
+
+
+   .main__title {
+    display: flex;
+    justify-content: space-between;
+   }
+
+     .main__icons {
+    display: flex;
+    
+    
+     }
+
+
+
+}
